@@ -1,0 +1,11 @@
+{
+  "id": "libra-vcs",
+  "name": "Libra VCS",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Version-control your vault with Libra — the AI-agent-native, Git-compatible VCS. Stage, commit, diff, branch, sync, and drive Libra's AI Code, automation, usage, and publish features without leaving Obsidian.",
+  "author": "Libra",
+  "authorUrl": "https://libra.tools",
+  "fundingUrl": "https://libra.tools",
+  "isDesktopOnly": true
+}

@@ -1,0 +1,31 @@
+{
+  "name": "libra-obsidian-plugin",
+  "version": "0.1.0",
+  "description": "Obsidian plugin that recognizes Libra repositories and exposes Libra's Git-compatible and AI-native features.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "typecheck": "tsc -noEmit -skipLibCheck",
+    "version": "node version-bump.mjs && libra add manifest.json versions.json"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "libra",
+    "version-control",
+    "vcs",
+    "git",
+    "ai"
+  ],
+  "author": "Libra",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "latest",
+    "typescript": "^5.4.0"
+  }
+}
